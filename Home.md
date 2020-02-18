@@ -2,6 +2,7 @@ Welcome to the BigDataChallenge wiki!
 
 Big Data Challenge
 Salma Aouf, Will Sherwin, Emery Urquhart, Onyx Yskamp
+
 Data Analysis Using R
 February 18, 2020
 
